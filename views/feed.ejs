@@ -1,0 +1,32 @@
+<!-- views/feed.ejs -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Insta Feed</title>
+    <style>
+        body { font-family: Arial; background: #fafafa; }
+        .post {
+            width: 300px;
+            margin: 20px auto;
+            border: 1px solid #ccc;
+            background: white;
+            padding: 10px;
+        }
+        img { width: 100%; }
+        .username { font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<h2 style="text-align:center;">Instagram Feed</h2>
+
+<% posts.forEach(post => { %>
+    <div class="post">
+        <p class="username"><%= post.username %></p>
+        <img src="<%= post.image %>" />
+        <p><%= post.caption %></p>
+    </div>
+<% }) %>
+
+</body>
+</html>
